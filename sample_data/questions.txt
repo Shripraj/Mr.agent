@@ -1,0 +1,5 @@
+What is the average revenue?
+Which region has the highest average revenue?
+Is marketing_spend correlated with revenue?
+What is the revenue trend over time?
+What are the main drivers of revenue?
