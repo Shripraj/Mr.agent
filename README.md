@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Semi-Autonomous AI Data Analyst Agent
 
 Upload a CSV/Excel file, describe a business problem and questions, review an automatic data profile and cleaning plan,
@@ -66,3 +67,6 @@ frontend/ src/App.jsx src/api.js src/components/{UploadForm,ProfileView,Approval
 * PostgreSQL: all SQL lives in `db.py` with parameterised queries; set `DATABASE_URL` and swap `connect()` (and `?` placeholders) for psycopg. LangGraph's `SqliteSaver` can be swapped for `PostgresSaver`.
 * Predictive analysis is a linear baseline (NumPy least squares), run only when a question asks for drivers/prediction and ≥50 complete rows exist.
 * Authentication / multi-user isolation is not included; add it before exposing the service publicly.
+=======
+# Mr.agent
+>>>>>>> 98afaac520fbdd66bb0fad1b175344718322a3cc
